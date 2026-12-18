@@ -84,7 +84,13 @@ body .page__footer {
 .triptych a {color:var(--muted);text-decoration:none;padding:0 4.5%;border-left:var(--rule);font-size:clamp(17px,1.21vw,20px)}
 .triptych a:first-child {border:0;padding-left:0;--x:4.4%}
 .triptych a:nth-child(2) {--x:49.8%;--size:356%;--y:98%}
-.triptych a:last-child {padding-right:0;--x:95.9%}
+.triptych a:last-child {padding-right:0}
+.book-plates {display:flex;justify-content:space-evenly;align-items:center;aspect-ratio:2.04;margin:12px 0 18px;background:#ecddc4;overflow:hidden}
+.book-plates img {height:92%;width:auto;max-width:30%;object-fit:contain;box-shadow:0 3px 7px #43260940;border-radius:0}
+@media (prefers-reduced-motion:no-preference) {
+  .book-plates img {transition:transform .4s}
+  .triptych a:hover .book-plates img {transform:translateY(-2%)}
+}
 #main .triptych h3 {font-size:clamp(24px,2.25vw,37px);line-height:1.05}
 #main .triptych a:hover h3 {color:var(--rust)}
 .triptych i {display:block;font-size:.54em;margin-bottom:5px}

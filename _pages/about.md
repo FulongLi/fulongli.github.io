@@ -24,8 +24,8 @@ redirect_from:
     <h2>Selected work</h2>
     <div class="triptych">
       <a href="https://aipel.co.uk/"><h3><i>I.</i>AIPE Labs</h3><span class="plate"></span>Open data and design tools for power electronics, from device measurements to complete converters. ↗</a>
-      <a href="https://github.com/FulongLi/Aion-Presence-Realtime"><h3><i>II.</i>Aion</h3><span class="plate"></span>A voice assistant whose particles gather into maps, portraits and engineering models. ↗</a>
-      <a href="https://github.com/FulongLi/Grand-Dreams"><h3><i>III.</i>Grand Dreams</h3><span class="plate"></span>My dream journal in Chinese, a growing collection of places and encounters to draw on when writing fiction. ↗</a>
+      <a href="https://spiritconnect.co.uk/presence"><h3><i>II.</i>Aion</h3><span class="plate"></span>A voice and visual interface for AI. Ask a question and watch a sphere of particles take the shape of an answer. ↗</a>
+      <a href="/Spirit-Connect-Fantasy/"><h3><i>III.</i>Spirit Connect Fantasy</h3><span class="book-plates"><img src="/Spirit-Connect-Fantasy/assets/web/DM_en.jpg" width="641" height="1024" alt=""><img src="/Spirit-Connect-Fantasy/assets/web/WF_en.jpg" width="641" height="1024" alt=""><img src="/Spirit-Connect-Fantasy/assets/web/MC_en.jpg" width="641" height="1024" alt=""></span>Explore my science fiction through the novels, timelines and character maps of Spirit Connect Fantasy. ↗</a>
     </div>
   </section>
   <section class="chapter" id="about">
