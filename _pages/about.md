@@ -34,7 +34,7 @@ redirect_from:
         <span>A voice assistant that shapes particles into maps and images. ↗</span>
       </a>
       <a href="/Spirit-Connect-Fantasy/">
-        <h3><i>III.</i>Spirit Connect Fantasy</h3>
+        <h3><i>III.</i>Novels</h3>
         <span class="plate"></span>
         <span>Explore my science fiction through novels and story maps. ↗</span>
       </a>
@@ -57,7 +57,7 @@ redirect_from:
   <section class="chapter" id="writing">
     <h2>Writing</h2>
     <div><a class="entry" href="/Spirit-Connect-Fantasy/">Spirit Connect Fantasy ↗</a>
-    <a class="entry" href="https://github.com/FulongLi/Spirit-Connect-Fantasy/tree/main/grand-dreams">Grand Dreams · Dream journals ↗</a>
+    <a class="entry" href="https://fulongli.github.io/Spirit-Connect-Fantasy/#grand-dreams">Grand Dreams · Dream journals ↗</a>
     <a class="entry" href="/year-archive/">Essays and notes →</a></div>
   </section>
   <section class="chapter" id="digital-legacy">
