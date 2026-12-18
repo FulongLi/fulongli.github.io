@@ -11,6 +11,9 @@ redirect_from:
 <main id="main" class="folio">
   <section class="coast-hero">
     <div class="landscape" role="img" aria-label="Fulong overlooking the Welsh coast at sunset"></div>
+    <div class="ginkgo" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </div>
     <h1>Fulong Li<span>.</span></h1>
     <p class="roles">Engineer. Researcher. Founder. Writer.</p>
     <p class="line">Exploring the intersection of energy, intelligence and human imagination.</p>
