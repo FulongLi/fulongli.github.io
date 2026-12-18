@@ -56,8 +56,8 @@ redirect_from:
   </section>
   <section class="chapter" id="writing">
     <h2>Writing</h2>
-    <div><a class="entry" href="/novels/">Spirit Connect Fantasy ↗</a>
-    <a class="entry" href="https://github.com/FulongLi/Grand-Dreams/blob/main/dreams/GD-001.md">When Ginkgo Leaves Touch the Water ↗</a>
+    <div><a class="entry" href="/Spirit-Connect-Fantasy/">Spirit Connect Fantasy ↗</a>
+    <a class="entry" href="https://github.com/FulongLi/Spirit-Connect-Fantasy/tree/main/grand-dreams">Grand Dreams · Dream journals ↗</a>
     <a class="entry" href="/year-archive/">Essays and notes →</a></div>
   </section>
   <section class="chapter" id="digital-legacy">
