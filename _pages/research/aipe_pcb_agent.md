@@ -11,7 +11,7 @@ project_contents: true
 
 AIPE PCB Agent is the PCB design agent in the AIPE framework. It turns a converter's requirements into editable KiCad schematics and board layouts, runs KiCad's own checks on them and packages the results for engineering review. This page explains the framework it belongs to, its role there, how the agent is organised, and a 5 kW SiC converter it has designed.
 
-[Explore the repository](https://github.com/FulongLi/AIPE-PCB-Agent)
+[Explore the repository](https://github.com/AIPE-Labs/AIPE-PCB-Agent)
 
 ## The AIPE Framework
 
@@ -27,7 +27,7 @@ PCB Agent works at the physical-design stage, downstream of **AIPE Electrical De
 | Outputs | Native KiCad projects, ERC/DRC and layout-check records, manufacturing exports and review documents |
 | Hand-off | AIPE-Workflows re-runs the KiCad ERC and DRC on the generated boards for its CAD/PCB gate; the results then go to human engineering review |
 
-A clean ERC/DRC result is a statement about the generated CAD files under the recorded rule set. It does not establish electrical safety, insulation compliance or manufacturability. The [agent interface](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/aipe.yaml) defines these inputs, outputs and limits.
+A clean ERC/DRC result is a statement about the generated CAD files under the recorded rule set. It does not establish electrical safety, insulation compliance or manufacturability. The [agent interface](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/aipe.yaml) defines these inputs, outputs and limits.
 
 ## How the Agent Is Organised
 
@@ -48,11 +48,11 @@ The agent is built around one shared circuit model. The model records every part
 | Verification | Runs native `kicad-cli` ERC and DRC with schematic parity, then checks netlist equality, routing quality, layout metrics and copper islands. |
 | Exports and records | Writes editable projects, PDFs, Gerber, drill, BOM, placement and STEP files, with SHA-256 manifests linking each output to its sources. |
 
-The converter-specific modules supply only design data and policies, while the shared tools do the CAD generation and checking. This lets buck, DAB and future converter projects reuse the same operations. The [automation architecture](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/docs/architecture.md) and [task workflow](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/docs/agent-workflow.md) describe the modules and their acceptance gates.
+The converter-specific modules supply only design data and policies, while the shared tools do the CAD generation and checking. This lets buck, DAB and future converter projects reuse the same operations. The [automation architecture](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/docs/architecture.md) and [task workflow](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/docs/agent-workflow.md) describe the modules and their acceptance gates.
 
 ## Example: 5 kW SiC Buck Converter
 
-This example shows a complete task, from the specification to two routed boards. The agent was asked to design a SiC synchronous buck converter; its [design requirements](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/examples/sic-buck-400v-200v-5kw/input/requirements.yaml) specify:
+This example shows a complete task, from the specification to two routed boards. The agent was asked to design a SiC synchronous buck converter; its [design requirements](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/examples/sic-buck-400v-200v-5kw/input/requirements.yaml) specify:
 
 | Parameter | Design value |
 | --- | --- |
@@ -95,6 +95,6 @@ The 120 × 80 mm control board brings together the TMS320F28335 DSP, local suppl
 
 The task produced two editable KiCad board projects and their schematics, together with BOMs, placement files, Gerbers, drill files, STEP models, check reports and hashed manifests. The design is a CAD-complete prototype for review: no board has been fabricated, energised or measured.
 
-A later clean-sheet revision (V3) redesigned the same converter after an independent review, moving the control board beside the power board on a keyed cable and mounting the heavy magnetics on the chassis. The [V3 package](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/examples/sic-buck-400v-200v-5kw-v3/README.md) and the [example history](https://github.com/FulongLi/AIPE-PCB-Agent/blob/main/docs/history.md) link each revision to its design records and review packages.
+A later clean-sheet revision (V3) redesigned the same converter after an independent review, moving the control board beside the power board on a keyed cable and mounting the heavy magnetics on the chassis. The [V3 package](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/examples/sic-buck-400v-200v-5kw-v3/README.md) and the [example history](https://github.com/AIPE-Labs/AIPE-PCB-Agent/blob/main/docs/history.md) link each revision to its design records and review packages.
 
-[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/FulongLi/AIPE-PCB-Agent) · [Back to Research](/research/)
+[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/AIPE-Labs/AIPE-PCB-Agent) · [Back to Research](/research/)

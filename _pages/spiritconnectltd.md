@@ -9,16 +9,16 @@ author_profile: true
 
 ---
 
-# Welcome to Spirit Connect Group
+## About the group
 
 Spirit Connect Group is my open and collaborative space for power electronics, AI-assisted engineering, creative systems, and long-term technical knowledge sharing.
 
-The group connects two main directions: a public-facing landing page for the broader Spirit Connect ecosystem, and Spirit Connect AIPE Labs for open-source AI + power electronics research tools.
+The group connects two main directions: a public-facing landing page for the broader Spirit Connect ecosystem, and AIPE Labs for open-source AI + power electronics research tools.
 
 ## Main Links
 
 - [Spirit Connect Landing Page](https://spiritconnect.co.uk/)
-- [Spirit Connect AIPE Labs](https://fulongli.github.io/Spirit-Connect-AIPE-Labs/)
+- [AIPE Labs](https://aipel.co.uk/)
 
 ---
 

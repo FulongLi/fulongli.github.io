@@ -11,7 +11,7 @@ project_contents: true
 
 AIPE CAD Agent is the mechanical-geometry agent in the AIPE framework. It turns parameter files into FreeCAD models of converter transformers, heat sinks, cold plates and complete assemblies, then checks those models for interference, fit and electrical clearance. This page explains the framework it belongs to, its role there, how the agent is organised, and the 10 kW DAB converter it has modelled.
 
-[Explore the repository](https://github.com/FulongLi/AIPE-CAD-Agent)
+[Explore the repository](https://github.com/AIPE-Labs/AIPE-CAD-Agent)
 
 ## The AIPE Framework
 
@@ -27,7 +27,7 @@ CAD Agent works at the physical-design stage, alongside the [PCB Agent](/researc
 | Outputs | Editable FreeCAD documents and STEP files, per-body volume and mass metadata, mesh hints and geometric check reports |
 | Hand-off | AIPE-Workflows records the models and their check summary under its CAD/PCB gate; open clearance items go to human engineering review |
 
-The models are illustrative geometry, not manufacturable designs. Required clearance and creepage distances are caller inputs, and no compliance with a standard is claimed. The [agent interface](https://github.com/FulongLi/AIPE-CAD-Agent/blob/main/aipe.yaml) defines these inputs, outputs and limits.
+The models are illustrative geometry, not manufacturable designs. Required clearance and creepage distances are caller inputs, and no compliance with a standard is claimed. The [agent interface](https://github.com/AIPE-Labs/AIPE-CAD-Agent/blob/main/aipe.yaml) defines these inputs, outputs and limits.
 
 ## How the Agent Is Organised
 
@@ -47,11 +47,11 @@ The agent separates the engineering rules from the CAD kernel. A pure-Python res
 | Geometric checks | Report interference volumes, keep-out and envelope intrusions, fit gaps and net-to-net clearance as pass, fail or review. |
 | Exports and metadata | Write FCStd and STEP files with volumes, masses, bounding boxes, mesh hints and rendered views, and re-import each STEP file to confirm its volumes. |
 
-Every body carries its material, electrical net and role, so the clearance check knows which conductors belong to which net. Conductors separated only by solid insulation, such as windings behind a barrier, are reported for review rather than passed, because creepage along surfaces is not traced. The [outputs and checks](https://github.com/FulongLi/AIPE-CAD-Agent/blob/main/docs/outputs-and-checks.md) and [parameter rules](https://github.com/FulongLi/AIPE-CAD-Agent/blob/main/docs/parameters.md) describe these stages in detail.
+Every body carries its material, electrical net and role, so the clearance check knows which conductors belong to which net. Conductors separated only by solid insulation, such as windings behind a barrier, are reported for review rather than passed, because creepage along surfaces is not traced. The [outputs and checks](https://github.com/AIPE-Labs/AIPE-CAD-Agent/blob/main/docs/outputs-and-checks.md) and [parameter rules](https://github.com/AIPE-Labs/AIPE-CAD-Agent/blob/main/docs/parameters.md) describe these stages in detail.
 
 ## Example: 10 kW DAB Converter
 
-This example models the mechanical parts of the AIPE benchmark converter: a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz. One command builds all four models from their [parameter files](https://github.com/FulongLi/AIPE-CAD-Agent/tree/main/examples/dab-10kw/params) with FreeCAD 1.1.4.
+This example models the mechanical parts of the AIPE benchmark converter: a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz. One command builds all four models from their [parameter files](https://github.com/AIPE-Labs/AIPE-CAD-Agent/tree/main/examples/dab-10kw/params) with FreeCAD 1.1.4.
 
 | Model | Geometry | Mass | Check outcome |
 | --- | --- | --- | --- |
@@ -89,10 +89,10 @@ The assembly places the primary and secondary power boards on standoffs above fo
 
 ### Within the Workflow Run
 
-In the [AIPE-Workflows DAB run](https://github.com/FulongLi/AIPE-Workflows/blob/main/examples/dab-10kw/README.md), the transformer and heat sink were built from upstream results rather than hand-written parameters. The transformer used the E70/33/32 core and winding layout chosen by the magnetics stage; its CAD mass of 0.864 kg compares with the magnetics estimate of 0.696 kg, the difference being mainly bobbin, barriers, clips and plate. The heat sink used the thermal stage's selected candidate; the CAD mass of the sink body, 0.275 kg, was 1.3 % below the thermal correlation model's 0.278 kg.
+In the [AIPE-Workflows DAB run](https://github.com/AIPE-Labs/AIPE-Workflows/blob/main/examples/dab-10kw/README.md), the transformer and heat sink were built from upstream results rather than hand-written parameters. The transformer used the E70/33/32 core and winding layout chosen by the magnetics stage; its CAD mass of 0.864 kg compares with the magnetics estimate of 0.696 kg, the difference being mainly bobbin, barriers, clips and plate. The heat sink used the thermal stage's selected candidate; the CAD mass of the sink body, 0.275 kg, was 1.3 % below the thermal correlation model's 0.278 kg.
 
 ### Task Outputs
 
 Each model produces an editable FreeCAD document, a STEP file, a keep-out STEP file, a metadata file and a check report. STEP re-import reproduced every solid's volume. The open review items are real: the transformer's inter-winding insulation has not yet been designed, and no part has been manufactured or measured.
 
-[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/FulongLi/AIPE-CAD-Agent) · [Back to Research](/research/)
+[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/AIPE-Labs/AIPE-CAD-Agent) · [Back to Research](/research/)

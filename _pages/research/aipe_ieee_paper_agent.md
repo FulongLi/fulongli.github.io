@@ -60,7 +60,7 @@ Four policies govern every stage: scientific integrity, citations, LaTeX and fig
 
 ## Example: Paper Plan for the 10 kW DAB Benchmark
 
-This example takes the AIPE benchmark, a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz, from executed design run to paper plan. The agent's idea-to-paper workflow was run with Claude Code as the host, together with its scripts to initialise and audit the manuscript. The evidence is the [AIPE-Workflows reference run](https://github.com/FulongLi/AIPE-Workflows/blob/main/examples/dab-10kw/README.md) of the converter: 14 tasks from specification to CAD and PCB, with every result recorded against a verification gate.
+This example takes the AIPE benchmark, a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz, from executed design run to paper plan. The agent's idea-to-paper workflow was run with Claude Code as the host, together with its scripts to initialise and audit the manuscript. The evidence is the [AIPE-Workflows reference run](https://github.com/AIPE-Labs/AIPE-Workflows/blob/main/examples/dab-10kw/README.md) of the converter: 14 tasks from specification to CAD and PCB, with every result recorded against a verification gate.
 
 | Input | Value |
 | --- | --- |

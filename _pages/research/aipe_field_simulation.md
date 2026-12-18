@@ -12,7 +12,7 @@ mathjax: true
 
 AIPE Field Simulation is the finite-element agent in the AIPE framework. It drives the open-source tools Gmsh and Elmer to solve the thermal, magnetostatic and eddy-current problems of power-electronics design, and records every solve as an auditable case. This page explains the framework it belongs to, its role there, how the agent is organised, and the heat sink of a 10 kW DAB converter that it has solved.
 
-[Explore the repository](https://github.com/FulongLi/AIPE-Field-Simulation)
+[Explore the repository](https://github.com/AIPE-Labs/AIPE-Field-Simulation)
 
 ## The AIPE Framework
 
@@ -28,7 +28,7 @@ Field Simulation is the solver-backed check on the analytical estimates made ear
 | Outputs | A case directory per solve with mesh, solver input, logs and fields, a summary of results and checks, and evidence records with tool versions and SHA-256 hashes |
 | Hand-off | AIPE-Workflows records the results under its field-simulation gate and reconciles them with the circuit model; engineering review follows |
 
-Results are verified against closed-form solutions and mesh refinement, not against measurements. The [agent interface](https://github.com/FulongLi/AIPE-Field-Simulation/blob/main/aipe.yaml) defines these inputs, outputs and limits.
+Results are verified against closed-form solutions and mesh refinement, not against measurements. The [agent interface](https://github.com/AIPE-Labs/AIPE-Field-Simulation/blob/main/aipe.yaml) defines these inputs, outputs and limits.
 
 ## How the Agent Is Organised
 
@@ -47,11 +47,11 @@ A simulation passes through five stages, and each stage hands the next a solver-
 | Post-processing and verification | Re-integrates the solved fields independently with numpy, checks energy balance and compares refinement levels; four benchmarks compare against closed-form solutions. |
 | Outputs | A case directory with tool versions, commands and SHA-256 hashes, a summary of results and checks, figures, a report and AIPE evidence records. |
 
-Four benchmarks prove the chain before any design model is trusted: a conduction slab, a coaxial magnetostatic conductor, a 100 kHz copper skin-effect slab and a 3-D fin, each within a fraction of a percent of its analytical solution at the finest mesh. The [architecture](https://github.com/FulongLi/AIPE-Field-Simulation/blob/main/docs/architecture.md) and [benchmarks](https://github.com/FulongLi/AIPE-Field-Simulation/blob/main/docs/validation.md) describe these stages in detail.
+Four benchmarks prove the chain before any design model is trusted: a conduction slab, a coaxial magnetostatic conductor, a 100 kHz copper skin-effect slab and a 3-D fin, each within a fraction of a percent of its analytical solution at the finest mesh. The [architecture](https://github.com/AIPE-Labs/AIPE-Field-Simulation/blob/main/docs/architecture.md) and [benchmarks](https://github.com/AIPE-Labs/AIPE-Field-Simulation/blob/main/docs/validation.md) describe these stages in detail.
 
 ## Example: Heat Sink for the 10 kW DAB Converter
 
-This example solves the heat sink that the [AIPE CAD Agent](/research/aipe-cad-agent/) designed for one primary half-bridge of the AIPE benchmark converter: a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz. The agent reads the CAD Agent's STEP model directly, so the geometry solved is the geometry that was designed. Two TO-247-4L SiC MOSFETs sit on alumina pads on a forced-air-cooled aluminium sink, and their losses, which rise with junction temperature, come from the [AIPE Thermal Design](https://github.com/FulongLi/AIPE-Thermal-Design) loss model.
+This example solves the heat sink that the [AIPE CAD Agent](/research/aipe-cad-agent/) designed for one primary half-bridge of the AIPE benchmark converter: a 10 kW dual-active-bridge converter from 800 V to 400 V at 100 kHz. The agent reads the CAD Agent's STEP model directly, so the geometry solved is the geometry that was designed. Two TO-247-4L SiC MOSFETs sit on alumina pads on a forced-air-cooled aluminium sink, and their losses, which rise with junction temperature, come from the [AIPE Thermal Design](https://github.com/AIPE-Labs/AIPE-Thermal-Design) loss model.
 
 The example asks three questions: how hot the junctions get at the nominal operating point, how much margin remains to the 125 °C design target, and how strongly the answer depends on the cooling. One command runs the whole chain in about two minutes.
 
@@ -146,4 +146,4 @@ The task produced a case directory for each solve, with the mesh, solver input, 
 - the base top, edges and holes are adiabatic and heat through the leads is ignored, both conservative;
 - the turn-off loss and the temperature factor of R<sub>DS(on)</sub> are assumptions of the loss model, to be replaced by device-database values.
 
-[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/FulongLi/AIPE-Field-Simulation) · [Back to Research](/research/)
+[AIPE Overview](/research/aipe/) · [Source Code](https://github.com/AIPE-Labs/AIPE-Field-Simulation) · [Back to Research](/research/)

@@ -1,43 +1,53 @@
 ---
+layout: default
 permalink: /
-title: "About"
-excerpt: "Power electronics, open-source tools, and creative systems."
-author_profile: true
+title: "Engineer, researcher, founder and writer"
+excerpt: "Fulong Li on power electronics, open engineering tools, artificial intelligence and fiction."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<div class="digital-legacy">
-  <p class="digital-legacy__title">My digital legacy...</p>
-  <blockquote>"Could someone in the future transform my website into a digital avatar of me?"</blockquote>
-  <p class="digital-legacy__note">BTW, if you are aliens, time travelers, or espers, please contact me now!</p>
-</div>
-
-## About Me
-
-I'm Fulong, a power electronics engineer and researcher based in the UK. My work focuses on converter design, wide-bandgap power devices, modelling and optimisation, current sensing, and energy-system integration.
-
-Recently, I have been exploring how AI-assisted engineering can make power-electronics design more open, data-driven, and accessible. This includes device libraries, design agents, optimisation workflows, and practical open-source tools for engineers and learners.
-
-Beyond engineering, I'm also a novelist who enjoys exploring ideas about technology, humanity, and destiny through storytelling. Writing gives me another way to question assumptions and express the creative side that complements my technical work.
-
-Through Spirit Connect, I hope to build an open, collaborative community where engineers, researchers, hobbyists, and creators can share knowledge, exchange ideas, and contribute to an open-source ecosystem that makes power electronics more accessible and more inspiring for everyone.
-
----
-
-## Current Focus
-
-- AI-assisted power electronics design and device modelling
-- Open-source datasets, design tools, and engineering workflows
-- Wide-bandgap devices, converter optimisation, and current sensing
-- Spirit Connect as a community for open knowledge in power electronics
-- Creative writing and speculative systems around technology and humanity
-
----
-
-For specific projects, repositories, and the most up-to-date work, please visit my [GitHub profile](https://github.com/FulongLi).
-
----
-
-**Feel free to reach out** via [email](mailto:fulong.li@ieee.org) or connect with me on [LinkedIn](https://www.linkedin.com/in/fulong-li-6bb443127/).
+<main id="main" class="folio">
+  <section class="coast-hero">
+    <div class="landscape" role="img" aria-label="Fulong overlooking the Welsh coast at sunset"></div>
+    <h1>Fulong Li<span>.</span></h1>
+    <p class="roles">Engineer. Researcher. Founder. Writer.</p>
+    <p class="line">Exploring the intersection of energy, intelligence and human imagination.</p>
+    <a class="explore" href="#projects">Explore my work ↓</a>
+    <p class="place"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 23C10 20 4 14 4 9a8 8 0 1 1 16 0c0 5-6 11-8 14M9 9a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></svg> Cardiff, UK</p>
+  </section>
+  <section id="projects">
+    <h2>Selected work</h2>
+    <div class="triptych">
+      <a href="https://aipel.co.uk/"><h3><i>I.</i>AIPE Labs</h3><span class="plate"></span>Open data and design tools for power electronics, from device measurements to complete converters. ↗</a>
+      <a href="https://github.com/FulongLi/Aion-Presence-Realtime"><h3><i>II.</i>Aion</h3><span class="plate"></span>A voice assistant whose particles gather into maps, portraits and engineering models. ↗</a>
+      <a href="https://github.com/FulongLi/Grand-Dreams"><h3><i>III.</i>Grand Dreams</h3><span class="plate"></span>My dream journal in Chinese, a growing collection of places and encounters to draw on when writing fiction. ↗</a>
+    </div>
+  </section>
+  <section class="chapter" id="about">
+    <h2>About me</h2>
+    <div><p>I’m Fulong Li, a power electronics engineer and researcher based in Cardiff. My doctoral research at Aston University explored how converters share power in low-voltage DC microgrids.</p>
+    <p>I founded <a href="https://github.com/AIPE-Labs">AIPE Labs</a> to make the measurements, models and decisions behind a converter design easier to share and reproduce.</p>
+    <p>In my novels, I explore how technology changes the choices people make and the futures they imagine.</p>
+    <a href="mailto:fulong.li@ieee.org">fulong.li@ieee.org ↗</a></div>
+  </section>
+  <section class="chapter" id="research">
+    <h2>Research</h2>
+    <div><details><summary>Power semiconductors</summary><p>I use switching measurements to model losses and study how temperature affects wide-bandgap devices.</p></details>
+    <details><summary>Converter design</summary><p>I explore how semiconductor and magnetic component choices affect efficiency, size and cooling requirements.</p></details>
+    <details><summary>DC microgrids</summary><p>I study how local controllers can share power and keep a common DC bus stable.</p></details>
+    <p class="refs"><a href="/research/">All research →</a> <a href="/publications/">Publications →</a></p></div>
+  </section>
+  <section class="chapter" id="writing">
+    <h2>Writing</h2>
+    <div><a class="entry" href="/novels/">Spirit Connect Fantasy ↗</a>
+    <a class="entry" href="https://github.com/FulongLi/Grand-Dreams/blob/main/dreams/GD-001.md">When Ginkgo Leaves Touch the Water ↗</a>
+    <a class="entry" href="/year-archive/">Essays and notes →</a></div>
+  </section>
+  <section class="chapter" id="digital-legacy">
+    <h2>My digital legacy</h2>
+    <div><p><em>Could someone in the future transform my website into a digital avatar of me?</em></p>
+    <small>By the way, if you’re an alien, a time traveller or an esper, <a href="mailto:fulong.li@ieee.org">please contact me now!</a></small></div>
+  </section>
+</main>
